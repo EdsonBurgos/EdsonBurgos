@@ -46,9 +46,8 @@ Construyo soluciones web de extremo a extremo, con foco en backend, APIs limpias
 
 > Por ahora mis desarrollos son privados o de clientes; aquí un resumen. Próximamente subiré proyectos personales open source (incluida una API REST en .NET).
 
-- **Enterprise QR System** — App móvil + backend para escaneo, gestión y trazabilidad.
-- **My WIMS** — Sistema de gestión de almacén, reportería y control vehicular.
-- **MedVigil** - Aplicación móvil para gestión de alarmas y notificaciones de tratamientos médicos
+- **My WIMS** — Sistema de gestión de almacén, reportería y control vehicular. https://demo.mywims.com/login
+- **MedVigil** - Aplicación móvil para gestión de alarmas y notificaciones de tratamientos médicos. En proceso de subir a playstore
 
 ---
 
