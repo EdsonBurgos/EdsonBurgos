@@ -1,53 +1,70 @@
-# 👋 Hey, I'm Black
+# Edson Burgos Macedo
 
-🚀 **Fullstack Developer**  
-Construyo soluciones digitales con visión de negocio, código limpio y mentalidad de crecimiento.  
-Creo en la independencia tecnológica y en crear valor, no solo software.
+**Fullstack Developer** · Enfoque backend (.NET / Node.js) · APIs REST
+
+Construyo soluciones web de extremo a extremo, con foco en backend, APIs limpias y código mantenible. Me mueve la independencia tecnológica y entregar valor de negocio, no solo software.
+
+📍 México · Abierto a nuevas oportunidades y proyectos
 
 ---
 
-## 🧠 About Me
-- Me muevo entre frontend y backend con fluidez.
-- Amante del código escalable, las buenas prácticas (SOLID, DRY, KISS).
-- Apasionado por el desarrollo de productos con propósito.
--  Creo contenido en **[CtrlBlacks](https://www.twitch.tv/ctrlblacks)**: charlas, juegos y desarrollo.
-- Objetivo: construir proyectos que hablen por sí solos.
+## 🧭 Sobre mí
+
+- Me muevo entre backend y frontend con fluidez; mi terreno más fuerte es la capa de servidor y el diseño de APIs.
+- Código escalable y buenas prácticas: **SOLID, DRY, KISS**.
+- Desarrollo asistido por IA (**Claude, ChatGPT**) como parte de mi flujo diario.
+- Creador de contenido en **[CtrlBlacks](https://www.twitch.tv/ctrlblacks)**: desarrollo, charlas y juegos.
+- En formación continua, actualmente reforzando **C# / .NET** y arquitectura de APIs.
 
 ---
 
 ## 🛠️ Tech Stack
-**Frontend:** Angular, Ionic, React, TailwindCSS, TypeScript  
-**Backend:** Node.js, NestJS, AdonisJS, Express  
-**Base de Datos:** PostgreSQL, MySQL, MongoDB  
-**Infraestructura:** Docker, Nginx, Firebase, AWS  
-**Herramientas:** Git, Nx Monorepo, Metronic, Figma, VSCode
+
+**Lenguajes:** C#, TypeScript, JavaScript, PHP, SQL
+**Backend / APIs:** .NET · ASP.NET · Node.js · NestJS · Express · AdonisJS — APIs REST
+**Frontend:** Angular, Ionic, React, TailwindCSS
+**Bases de datos:** PostgreSQL, SQL Server, MySQL
+**Infraestructura:** Docker, Nginx, Firebase, AWS
+**Herramientas:** Git, GitHub, Nx Monorepo, Figma, Jetbrains IDE's
 
 ---
 
-[//]: # ()
-[//]: # (## 📊 GitHub Stats)
+## 💼 Experiencia
 
-[//]: # (![Black's GitHub stats]&#40;https://github-readme-stats.vercel.app/api?username=EdsonBurgos&show_icons=true&theme=tokyonight&#41;  )
-
-[//]: # (![Top Langs]&#40;https://github-readme-stats.vercel.app/api/top-langs/?username=EdsonBurgos&layout=compact&theme=tokyonight&#41;)
-
-[//]: # ()
-[//]: # (---)
-
-## 🚀 Featured Projects
-🔹 **Enterprise QR System** – Sistema móvil + backend para gestión de escaneo y trazabilidad.  
-🔹 **My Wims** – Sistema de gestión de almacenamiento, reportería y control vehicular.
-
-*(Más proyectos próximamente... la constancia paga.)*
+- **Independiente** — Fullstack Developer · *2025 – actualidad*
+  Soluciones web a medida para clientes, abarcando backend, frontend e integración de APIs REST.
+- **Casa Mecate** — Fullstack Developer · *2024 – 2025*
+  Sistemas a medida para múltiples clientes: desarrollo, mantenimiento y soporte. Flujo con Git/GitHub y desarrollo asistido con IA (Amazon Q).
+- **S2Next / Grupo Dportenis** — Fullstack Developer · *2022 – 2024*
+  Módulos internos: backend en PHP/Laminas y frontend en TypeScript, sobre PostgreSQL.
+- **E-GAM Digital** — Fullstack Developer · *2021 – 2022*
+  Sistemas con Laravel + Vue.js, endpoints REST y coordinación de equipo.
 
 ---
 
-## 📫 Let's Connect
-- 🎮 TikTok: [@ctrlblacks](https://www.tiktok.com/@lwblacks)
-- 💼 LinkedIn: [Edson Burgos](https://www.linkedin.com/in/edson-edian-burgos-macedo-25942916b/)
-- 📧 Email: [edsonburgosmacedo@gmail.com](mailto:edsonburgosmacedo@gmail.com)
+## 🚀 Proyectos destacados
+
+> Por ahora mis desarrollos son privados o de clientes; aquí un resumen. Próximamente subiré proyectos personales open source (incluida una API REST en .NET).
+
+- **Enterprise QR System** — App móvil + backend para escaneo, gestión y trazabilidad.
+- **My WIMS** — Sistema de gestión de almacén, reportería y control vehicular.
+- **MedVigil** - Aplicación móvil para gestión de alarmas y notificaciones de tratamientos médicos
 
 ---
 
-> 🧠 *“Code is art. Business is the frame. Together, they build impact.”*  
+## 📫 Contacto
 
+- 💼 LinkedIn — [Edson Burgos](https://www.linkedin.com/in/edson-edian-burgos-macedo-25942916b/)
+- 📧 Email — [edsonburgosmacedo@gmail.com](mailto:edsonburgosmacedo@gmail.com)
+- 🎮 Twitch — [CtrlBlacks](https://www.twitch.tv/ctrlblacks)
+- 📱 Tel — [+52 56 4357 8356](tel:+525643578356)
+
+
+<!--
+## 📊 GitHub Stats
+Actívalo cuando tengas actividad/repos públicos — con el perfil vacío luce pobre.
+Verifica que el username sea el correcto antes de descomentar.
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=EdsonBurgos&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EdsonBurgos&layout=compact&theme=tokyonight)
+-->
