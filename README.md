@@ -14,7 +14,7 @@ Mi terreno más fuerte es el **backend y el diseño de APIs**; también desarrol
 
 </div>
 
-> ✅ **Abierto a nuevas oportunidades y proyectos** · 🏠 Remoto · 📍 Estado de México · Me interesa especialmente la **logística y la gestión de almacenes**.
+> **Disponible para nuevos proyectos y oportunidades.** Trabajo en remoto desde el Estado de México. Quiero seguir creciendo como desarrollador y usar lo que sé para construir mejores soluciones.
 
 ---
 
