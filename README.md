@@ -22,23 +22,17 @@ Mi terreno más fuerte es el **backend y el diseño de APIs**; también desarrol
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>📦 MyWims</h3>
       <p>Sistema de gestión de almacén (WMS): inventario, reportería y control vehicular.</p>
       <img src="https://img.shields.io/badge/tipo-WMS-2A623D?style=flat-square&labelColor=1A472A" alt="WMS" />
       <img src="https://img.shields.io/badge/estado-privado_de_cliente-2A623D?style=flat-square&labelColor=1A472A" alt="Privado de cliente" />
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>💊 <a href="https://github.com/EdsonBurgos/medvigil">MedVigil</a></h3>
       <p>App Android 100% offline para programar alarmas y recordatorios de tratamientos médicos.</p>
       <img src="https://img.shields.io/badge/Kotlin-Android-2A623D?style=flat-square&logo=kotlin&logoColor=AAAAAA&labelColor=1A472A" alt="Kotlin · Android" />
       <img src="https://img.shields.io/badge/estado-en_publicación_(Play)-2A623D?style=flat-square&labelColor=1A472A" alt="En publicación en Google Play" />
-    </td>
-    <td width="33%" valign="top">
-      <h3>🧼 <a href="https://github.com/EdsonBurgos/soaplab">SoapLab</a></h3>
-      <p>Inventario de práctica que expone la misma lógica por SOAP (CoreWCF) y REST, con pruebas xUnit.</p>
-      <img src="https://img.shields.io/badge/.NET_8-C%23_·_SQL_Server-2A623D?style=flat-square&logo=dotnet&logoColor=AAAAAA&labelColor=1A472A" alt=".NET 8 · C# · SQL Server" />
-      <img src="https://img.shields.io/badge/estado-open_source-2A623D?style=flat-square&labelColor=1A472A" alt="Open source" />
     </td>
   </tr>
 </table>
